@@ -1,0 +1,47 @@
+# Data files
+data/raw/
+data/processed/
+*.csv
+*.zip
+*.parquet
+
+# Vector store (large binary)
+vector_store/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Models (large)
+models/
+*.bin
+*.safetensors
+*.pkl
